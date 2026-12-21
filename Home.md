@@ -5,7 +5,7 @@
 <p align="center"><strong>Automated database backup restore testing on Kubernetes</strong></p>
 <p align="center">
   <a href="https://github.com/ahmershahdev/restorejury">Repository</a> ·
-  <a href="https://github.com/ahmershahdev/restorejury/releases/tag/v1.0.0">v1.0.0</a> ·
+  <a href="https://github.com/ahmershahdev/restorejury/releases/tag/v1.0.1">v1.0.1</a> ·
   <a href="https://restorejury.ahmershah.dev/">Dashboard</a> ·
   <a href="https://artifacthub.io/packages/helm/restorejury/restorejury">Artifact Hub (Helm)</a> ·
   <a href="https://artifacthub.io/packages/olm/restorejury-operator/restorejury">Artifact Hub (OLM)</a> ·
@@ -48,7 +48,7 @@ The portfolio pages are deployed independently of the RestoreJury repository.
 
 ## Release status
 
-v1.0.0 is available. The [roadmap](https://github.com/ahmershahdev/restorejury/blob/main/docs/roadmap.md) tracks
+v1.0.1 is available. The [roadmap](https://github.com/ahmershahdev/restorejury/blob/main/docs/roadmap.md) tracks
 all milestones. The [Helm chart](https://artifacthub.io/packages/helm/restorejury/restorejury) and
 [OLM operator](https://artifacthub.io/packages/olm/restorejury-operator/restorejury) are registered on Artifact Hub.
 Artifact Hub indexes repositories periodically; the packages are directly available from GHCR.

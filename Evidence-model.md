@@ -70,7 +70,7 @@ checks indexes and hashes, and compares its final position with the stored head.
 the evidence database for independent audit records.
 
 ```sh
-java -jar api/target/api-1.0.0.jar verify
+java -jar api/target/api-1.0.1.jar verify
 ```
 
 Run with the evidence database configuration. The command exits with a nonzero status for an invalid chain.

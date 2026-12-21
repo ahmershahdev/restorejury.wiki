@@ -67,7 +67,7 @@ Install the published OCI chart directly from the registry:
 
 ```sh
 helm upgrade --install restorejury oci://ghcr.io/ahmershahdev/restorejury \
-  --version 1.0.3 --namespace restorejury-system --values values-local.yaml --wait --timeout 5m
+  --version 1.0.4 --namespace restorejury-system --values values-local.yaml --wait --timeout 5m
 ```
 
 The API service is internal to the cluster. Use a local port-forward to validate the dashboard and API:
@@ -125,7 +125,7 @@ Install the bundle through your OLM catalog or `operator-sdk run bundle`, and gr
 backup and keyset Secret names. Use the full Helm installation for bundled evidence and dashboard access.
 
 ```sh
-operator-sdk run bundle ghcr.io/ahmershahdev/restorejury-bundle:1.0.0 \
+operator-sdk run bundle ghcr.io/ahmershahdev/restorejury-bundle:1.0.1 \
   --namespace restorejury-system
 ```
 
