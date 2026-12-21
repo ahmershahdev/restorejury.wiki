@@ -18,6 +18,10 @@
 
 - [Source code](https://github.com/ahmershahdev/restorejury)
 - [Releases](https://github.com/ahmershahdev/restorejury/releases)
+- [Project page](https://ahmershah.dev/projects/restorejury)
+- [Walkthrough](https://ahmershah.dev/projects/restorejury/walkthrough-720.mp4)
+- [Case study](https://ahmershah.dev/blogs/restorejury-case-study-database-restore-verification)
+- [Engineering article](https://ahmershah.dev/blogs/a-backup-is-only-as-good-as-its-restore)
 - [Artifact Hub (Helm)](https://artifacthub.io/packages/helm/restorejury/restorejury)
 - [Artifact Hub (OLM)](https://artifacthub.io/packages/olm/restorejury-operator/restorejury)
 - [Roadmap](https://github.com/ahmershahdev/restorejury/blob/main/docs/roadmap.md)
