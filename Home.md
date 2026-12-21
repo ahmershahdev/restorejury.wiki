@@ -1,1 +1,40 @@
-Welcome to the restorejury wiki!
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ahmershahdev/restorejury/main/web/public/favicon.svg" width="88" alt="RestoreJury logo">
+</p>
+<h1 align="center">RestoreJury</h1>
+<p align="center"><strong>Automated database backup restore testing on Kubernetes</strong></p>
+<p align="center">
+  <a href="https://github.com/ahmershahdev/restorejury">Repository</a> ·
+  <a href="https://github.com/ahmershahdev/restorejury/releases/tag/v1.0.0">v1.0.0</a> ·
+  <a href="https://restorejury.ahmershah.dev/">Dashboard</a>
+</p>
+
+A completed backup job confirms that a backup was written. RestoreJury tests whether the stored backup can be
+restored and whether the recovered data satisfies your SQL checks. It runs PostgreSQL and MySQL trials in isolated
+Kubernetes namespaces and records durable, verifiable recovery evidence.
+
+![RestoreJury recovery overview with synthetic trial data](https://raw.githubusercontent.com/ahmershahdev/restorejury/main/docs/images/recovery-overview.png)
+
+## Get started
+
+| Guide | What you will learn |
+| --- | --- |
+| [Kind demo](https://github.com/ahmershahdev/restorejury/wiki/Kind-demo) | Run one successful and one broken backup in a disposable cluster |
+| [Installation](https://github.com/ahmershahdev/restorejury/wiki/Installation) | Deploy the Helm chart, configure credentials, TLS and OIDC, or install with OLM |
+| [Operations](https://github.com/ahmershahdev/restorejury/wiki/Operations) | Write and schedule restore trials, inspect results, monitor and export evidence |
+| [Troubleshooting](https://github.com/ahmershahdev/restorejury/wiki/Troubleshooting) | Diagnose restore, cleanup, API and notification failures |
+
+## Technical reference
+
+| Guide | What you will find |
+| --- | --- |
+| [Architecture](https://github.com/ahmershahdev/restorejury/wiki/Architecture) | Components, trust boundaries, run lifecycle and evidence publication |
+| [Evidence model](https://github.com/ahmershahdev/restorejury/wiki/Evidence-model) | PostgreSQL ERD, schema, integrity chain and notifications |
+| [Configuration and API](https://github.com/ahmershahdev/restorejury/wiki/Configuration-and-API) | Trial fields, configuration variables, REST endpoints and roles |
+| [Development and testing](https://github.com/ahmershahdev/restorejury/wiki/Development-and-testing) | Module structure, local toolchain, tests, coverage and CI |
+| [Release verification](https://github.com/ahmershahdev/restorejury/wiki/Release-verification) | Signed artifacts, SBOMs, checksums and registry references |
+
+## Release status
+
+v1.0.0 is available. The [roadmap](https://github.com/ahmershahdev/restorejury/blob/main/docs/roadmap.md) tracks
+all milestones. Helm and OLM Artifact Hub registration remains outstanding.
