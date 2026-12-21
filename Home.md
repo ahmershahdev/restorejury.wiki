@@ -38,3 +38,6 @@ Kubernetes namespaces and records durable, verifiable recovery evidence.
 
 v1.0.0 is available. The [roadmap](https://github.com/ahmershahdev/restorejury/blob/main/docs/roadmap.md) tracks
 all milestones. Helm and OLM Artifact Hub registration remains outstanding.
+
+RestoreJury validates existing PostgreSQL and MySQL backups in temporary environments. Taking backups, restoring into
+production, whole-cluster recovery and other database engines are outside the scope of v1.0.0.
