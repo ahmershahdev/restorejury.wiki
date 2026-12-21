@@ -18,5 +18,7 @@
 
 - [Source code](https://github.com/ahmershahdev/restorejury)
 - [Releases](https://github.com/ahmershahdev/restorejury/releases)
+- [Artifact Hub (Helm)](https://artifacthub.io/packages/helm/restorejury/restorejury)
+- [Artifact Hub (OLM)](https://artifacthub.io/packages/olm/restorejury-operator/restorejury)
 - [Roadmap](https://github.com/ahmershahdev/restorejury/blob/main/docs/roadmap.md)
 - [Security policy](https://github.com/ahmershahdev/restorejury/blob/main/SECURITY.md)

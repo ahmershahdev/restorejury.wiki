@@ -62,11 +62,12 @@ helm upgrade --install restorejury charts/restorejury \
 kubectl -n restorejury-system get deployments,pods,services
 ```
 
-For the published version, install the OCI chart from the registry:
+Browse the [Helm package on Artifact Hub](https://artifacthub.io/packages/helm/restorejury/restorejury).
+Install the published OCI chart directly from the registry:
 
 ```sh
 helm upgrade --install restorejury oci://ghcr.io/ahmershahdev/restorejury \
-  --version 1.0.0 --namespace restorejury-system --values values-local.yaml --wait --timeout 5m
+  --version 1.0.1 --namespace restorejury-system --values values-local.yaml --wait --timeout 5m
 ```
 
 The API service is internal to the cluster. Use a local port-forward to validate the dashboard and API:
@@ -108,6 +109,8 @@ Viewer and operator sessions can read evidence. The operator role can also verif
 Machine tokens remain separate. Keep the default Secure, HttpOnly and SameSite=Lax session cookie settings.
 
 ## OLM installation
+
+Browse the [OLM package on Artifact Hub](https://artifacthub.io/packages/olm/restorejury-operator/restorejury).
 
 The [OLM bundle](https://github.com/ahmershahdev/restorejury/blob/main/bundle/generated) installs the operator in its own namespace. Apply the workspace policy
 before installing the bundle, using the same namespace and service account name:

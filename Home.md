@@ -6,7 +6,9 @@
 <p align="center">
   <a href="https://github.com/ahmershahdev/restorejury">Repository</a> ·
   <a href="https://github.com/ahmershahdev/restorejury/releases/tag/v1.0.0">v1.0.0</a> ·
-  <a href="https://restorejury.ahmershah.dev/">Dashboard</a>
+  <a href="https://restorejury.ahmershah.dev/">Dashboard</a> ·
+  <a href="https://artifacthub.io/packages/helm/restorejury/restorejury">Artifact Hub (Helm)</a> ·
+  <a href="https://artifacthub.io/packages/olm/restorejury-operator/restorejury">Artifact Hub (OLM)</a>
 </p>
 
 A completed backup job confirms that a backup was written. RestoreJury tests whether the stored backup can be
@@ -37,7 +39,9 @@ Kubernetes namespaces and records durable, verifiable recovery evidence.
 ## Release status
 
 v1.0.0 is available. The [roadmap](https://github.com/ahmershahdev/restorejury/blob/main/docs/roadmap.md) tracks
-all milestones. Helm and OLM Artifact Hub registration remains outstanding.
+all milestones. The [Helm chart](https://artifacthub.io/packages/helm/restorejury/restorejury) and
+[OLM operator](https://artifacthub.io/packages/olm/restorejury-operator/restorejury) are registered on Artifact Hub.
+Artifact Hub indexes repositories periodically; the packages are directly available from GHCR.
 
 RestoreJury validates existing PostgreSQL and MySQL backups in temporary environments. Taking backups, restoring into
 production, whole-cluster recovery and other database engines are outside the scope of v1.0.0.
